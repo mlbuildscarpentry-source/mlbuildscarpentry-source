@@ -5,33 +5,33 @@ import ContactForm from "./components/ContactForm";
 const services = [
   {
     number: "01",
-    title: "Custom Decks",
-    text: "Pressure-treated, cedar and composite decks built to last.",
+    title: "Renovations & Additions",
+    text: "Interior and exterior renovations, addition framing and the finish work that ties it all together.",
   },
   {
     number: "02",
-    title: "Garages",
-    text: "Custom garages and structural framing completed with precision.",
+    title: "Garages & Framing",
+    text: "Custom garages and structural carpentry for additions, renovations and new builds.",
   },
   {
     number: "03",
-    title: "Renovations",
-    text: "Interior and exterior renovations tailored to your home.",
+    title: "Custom Decks",
+    text: "Pressure-treated, cedar and composite decks built to fit your home and yard.",
   },
   {
     number: "04",
-    title: "Framing",
-    text: "Structural framing for additions, garages and custom homes.",
+    title: "Exterior Carpentry",
+    text: "Siding, exterior trim, privacy screens, fences, railings and stairs.",
   },
   {
     number: "05",
-    title: "Exterior Carpentry",
-    text: "Pergolas, fences, siding, railings and stairs.",
+    title: "Interior Finishing",
+    text: "Trim, flooring, feature walls, stair finishing and custom details.",
   },
   {
     number: "06",
-    title: "Interior Finishing",
-    text: "Trim, flooring, feature walls, stair finishing and custom details.",
+    title: "Pergolas & Outdoor Structures",
+    text: "Custom carpentry for outdoor spaces, from shade structures to covered entries.",
   },
 ];
 
@@ -61,21 +61,17 @@ export default function Home() {
         <div className="hero-inner">
 
           <p className="eyebrow">
-            RED SEAL CARPENTER • DECKS • GARAGES • RENOVATIONS • OTTAWA
+            RED SEAL CARPENTRY • OTTAWA & EASTERN ONTARIO
           </p>
 
           <h1>
-            Quality Craftsmanship
-            <br />
-            That Speaks for Itself.
+            Ottawa Renovations & Additions
           </h1>
 
           <p className="hero-copy">
-            From custom decks and garages to renovations, framing,
-            exterior carpentry and interior finishing,
-            MLBUILDS delivers exceptional workmanship
-            with attention to detail, honest communication,
-            and results built to last.
+            From renovating your home to framing an addition or building a garage,
+            MLBuilds brings hands-on Red Seal carpentry to Ottawa, Orléans,
+            Clarence-Rockland and nearby communities.
           </p>
 
           <div className="hero-actions">
@@ -171,9 +167,9 @@ export default function Home() {
             </p>
 
             <h2>
-              Built with pride.
+              Built with skill.
               <br />
-              Managed with care.
+              Made to last.
             </h2>
 
           </div>
@@ -181,15 +177,15 @@ export default function Home() {
           <div className="about-copy">
 
             <p>
-              MLBUILDS Carpentry is a locally owned company proudly serving
-              Ottawa and surrounding areas. Every project receives hands-on
-              attention, honest communication, and exceptional craftsmanship.
+              MLBuilds Inc. is a locally owned carpentry company. We care about the
+              parts you see, like tidy trim and clean transitions, and the parts
+              behind them, like solid framing and how water is kept out.
             </p>
 
             <p>
-              Whether you're planning a custom deck, garage, renovation,
-              framing project, or interior finishing, our goal is simple:
-              deliver a result that is built to last.
+              We work with homeowners and general contractors across Ottawa and
+              Eastern Ontario. Tell us what you’re planning and we’ll help
+              you figure out the next step.
             </p>
 
             <a href="#contact" className="text-link">
@@ -221,9 +217,8 @@ export default function Home() {
           </div>
 
           <p>
-            A selection of custom decks, renovations, garages,
-            framing, exterior carpentry and interior finishing
-            completed by MLBUILDS.
+            A closer look at the stairs, privacy screens and exterior details
+            in our project gallery.
           </p>
 
         </div>
@@ -285,9 +280,9 @@ export default function Home() {
             </h2>
 
             <p>
-              Share a few details about your project and MLBUILDS will
-              contact you to discuss the scope, timeline and provide a
-              free estimate.
+              Tell us where you’re building and what you have in mind.
+              Leave an email or phone number and we’ll get in touch to
+              discuss your project and next steps.
             </p>
 
             <div className="contact-details">

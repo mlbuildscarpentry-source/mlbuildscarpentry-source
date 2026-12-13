@@ -5,31 +5,12 @@ export const metadata = {
   metadataBase: new URL("https://mlbuildscarpentry.ca"),
 
   title: {
-    default: "MLBUILDS Carpentry | Deck Builder & Renovation Contractor Ottawa",
+    default: "Ottawa Renovations & Additions | MLBuilds Carpentry",
     template: "%s | MLBUILDS Carpentry",
   },
 
   description:
-    "MLBUILDS Carpentry is a Red Seal carpentry company serving Ottawa and surrounding areas. We specialize in custom decks, garages, framing, renovations, fences, pergolas, siding, exterior carpentry and interior finishing. Fully insured. Free estimates.",
-
-  keywords: [
-    "Ottawa carpenter",
-    "Deck builder Ottawa",
-    "Deck contractor Ottawa",
-    "Garage builder Ottawa",
-    "Framing contractor Ottawa",
-    "Custom decks Ottawa",
-    "Composite decks Ottawa",
-    "Pressure treated decks Ottawa",
-    "Cedar decks Ottawa",
-    "Renovations Ottawa",
-    "Interior finishing Ottawa",
-    "Exterior carpentry Ottawa",
-    "Fence builder Ottawa",
-    "Pergola builder Ottawa",
-    "Red Seal Carpenter",
-    "MLBUILDS Carpentry",
-  ],
+    "Red Seal carpentry for renovations, additions, garages and decks in Ottawa, Orléans, Clarence-Rockland and nearby communities. Request a free estimate from MLBuilds.",
 
   authors: [
     {
@@ -51,10 +32,10 @@ export const metadata = {
 
   openGraph: {
     title:
-      "MLBUILDS Carpentry | Deck Builder & Renovation Contractor Ottawa",
+      "Ottawa Renovations & Additions | MLBuilds Carpentry",
 
     description:
-      "Quality craftsmanship that speaks for itself. Custom decks, garages, framing, renovations and interior finishing throughout Ottawa and surrounding areas.",
+      "Red Seal carpentry for renovations, addition framing, garages and decks across Ottawa and Eastern Ontario.",
 
     url: "https://mlbuildscarpentry.ca",
 
@@ -80,7 +61,7 @@ export const metadata = {
     title: "MLBUILDS Carpentry",
 
     description:
-      "Quality craftsmanship that speaks for itself.",
+      "Built with skill. Made to last.",
 
     images: ["/images/hero.jpg"],
   },
@@ -114,7 +95,7 @@ export default function RootLayout({ children }) {
     description:
       "MLBUILDS Carpentry specializes in custom decks, garages, framing, renovations, fences, pergolas, siding, exterior carpentry and interior finishing throughout Ottawa and surrounding areas.",
 
-    slogan: "Quality craftsmanship that speaks for itself.",
+    slogan: "Built with skill. Made to last.",
 
     address: {
       "@type": "PostalAddress",
