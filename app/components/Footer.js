@@ -12,7 +12,7 @@ export default function Footer() {
           />
 
           <p>
-            Quality craftsmanship that speaks for itself.
+            Built with skill. Made to last.
             Proudly serving Ottawa and surrounding areas.
           </p>
         </div>
@@ -76,7 +76,7 @@ export default function Footer() {
       </div>
 
       <div className="footer-bottom">
-        © {new Date().getFullYear()} MLBUILDS Carpentry • Quality Craftsmanship That Speaks for Itself.
+        © {new Date().getFullYear()} MLBUILDS Carpentry • Built with skill. Made to last.
       </div>
 
     </footer>
