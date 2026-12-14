@@ -49,6 +49,27 @@ export const services = [
     ],
     brief: "Send a photo of the space, rough dimensions and one or two examples of the look you’re after. Let us know what the piece needs to do and when you need it.",
   },
+  {
+    slug: "custom-decks",
+    name: "Custom Decks",
+    title: "Custom Decks in Ottawa",
+    lede: "A new deck or a better layout for the one you have. We build outdoor spaces that fit your home and how you use your yard.",
+    description: "Custom decks, deck rebuilds, railings and stairs in Ottawa, Orléans and Clarence-Rockland. Request a free quote from MLBuilds.",
+    number: "04",
+    image: "/images/IMG_4251.JPG",
+    alt: "Wood backyard deck with wide stairs between two levels",
+    caption: "Wide steps connect two deck levels and make it easy to move between them.",
+    focus: "center 73%",
+    work: [
+      ["New decks & expansions", "A layout that suits how you actually use the yard, with room for seating, cooking and a comfortable path to the stairs."],
+      ["Deck rebuilds", "If your deck needs more than new boards, we can take a look and talk through what can stay and what needs replacing."],
+      ["Stairs, railings & privacy screens", "Details that make the deck feel finished and work better day to day."],
+    ],
+    gallery: [
+      { image: "/images/IMG_4370.JPG", alt: "Wood deck stairs beside a diagonal-board privacy screen", caption: "A diagonal-board privacy screen beside a deck stair landing." },
+    ],
+    brief: "Send a wide photo of your yard or existing deck, rough dimensions and your town. If you have a material or layout in mind, send that too.",
+  },
 ];
 
 export function serviceMetadata(service) {

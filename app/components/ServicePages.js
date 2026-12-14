@@ -79,6 +79,22 @@ export default function ServicePage({ service }) {
               </article>
             ))}
           </div>
+          {service.gallery?.length > 0 && (
+            <section className="ml-service-gallery" aria-labelledby="service-gallery">
+              <p className="ml-kicker">Project details</p>
+              <h2 id="service-gallery">A closer look</h2>
+              <div className="ml-service-gallery-grid">
+                {service.gallery.map((photo) => (
+                  <figure className="ml-gallery-photo" key={photo.image}>
+                    <div className="ml-gallery-img">
+                      <Image src={photo.image} alt={photo.alt} fill sizes="(max-width: 760px) 90vw, 42vw" style={{objectFit:"cover"}} />
+                    </div>
+                    <figcaption>{photo.caption}</figcaption>
+                  </figure>
+                ))}
+              </div>
+            </section>
+          )}
           <div className="ml-service-cta">
             <div><h2>Tell us what you’re planning.</h2><p>{service.brief}</p></div>
             <a className="ml-quote" href="/#contact">Request a free quote <span aria-hidden="true">↗</span></a>

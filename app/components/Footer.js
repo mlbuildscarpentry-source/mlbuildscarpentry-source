@@ -20,7 +20,7 @@ export default function Footer() {
         <div className="footer-column">
           <h3>Services</h3>
 
-          <a href="/#services">Custom Decks</a>
+          <a href="/custom-decks">Custom Decks</a>
           <a href="/#services">Garages</a>
           <a href="/renovations-additions">Renovations &amp; Additions</a>
           <a href="/#services">Framing</a>
