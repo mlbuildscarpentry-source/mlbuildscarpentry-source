@@ -1,10 +1,6 @@
+import { services } from "./service-content";
+
 export default function sitemap() {
-  return [
-    {
-      url: "https://mlbuildscarpentry.ca",
-      lastModified: new Date(),
-      changeFrequency: "weekly",
-      priority: 1,
-    },
-  ];
+  const origin = "https://mlbuildscarpentry.ca";
+  return [{ url: origin + "/" }, ...services.map(({ slug }) => ({ url: origin + "/" + slug }))];
 }

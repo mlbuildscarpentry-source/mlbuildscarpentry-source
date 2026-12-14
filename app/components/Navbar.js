@@ -1,7 +1,7 @@
 export default function Navbar() {
   return (
     <nav className="site-nav">
-      <a href="#home" className="brand">
+      <a href="/" aria-label="MLBuilds home" className="brand">
         <img
           src="/images/mlbuildslogo.png"
           alt="MLBUILDS Carpentry"
@@ -11,10 +11,10 @@ export default function Navbar() {
       </a>
 
       <div className="nav-links">
-        <a href="#services">Services</a>
-        <a href="#projects">Projects</a>
-        <a href="#about">About</a>
-        <a href="#contact" className="nav-cta">
+        <a href="/#services">Services</a>
+        <a href="/#projects">Projects</a>
+        <a href="/#about">About</a>
+        <a href="/#contact" className="nav-cta">
           Free Quote
         </a>
       </div>
