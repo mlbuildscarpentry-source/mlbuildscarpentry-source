@@ -46,6 +46,7 @@ const trustItems = [
 export default function Home() {
   return (
     <main>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"WebSite","name":"MLBuilds Carpentry","alternateName":"ML Builds","url":"https://mlbuildscarpentry.ca/"}) }} />
 
       {/* HERO */}
 
