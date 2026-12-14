@@ -73,7 +73,7 @@ export default function ContactForm() {
           <option>Garage or framing</option>
           <option>Deck or outdoor structure</option>
           <option>Exterior carpentry</option>
-          <option>Interior finishing</option>
+          <option>Finish carpentry or custom millwork</option>
           <option>Other</option>
         </select>
       </label>

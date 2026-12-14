@@ -1,3 +1,4 @@
+import { ServicePathways } from "./components/ServicePages";
 import Footer from "./components/Footer";
 import Gallery from "./components/Gallery";
 import ContactForm from "./components/ContactForm";
@@ -25,8 +26,8 @@ const services = [
   },
   {
     number: "05",
-    title: "Interior Finishing",
-    text: "Trim, flooring, feature walls, stair finishing and custom details.",
+    title: "Finish Carpentry & Custom Millwork",
+    text: "Trim, built-ins, cabinetry, feature walls and custom interior details.",
   },
   {
     number: "06",
@@ -129,6 +130,8 @@ export default function Home() {
           </p>
 
         </div>
+
+        <ServicePathways />
 
         <div className="services-grid">
 

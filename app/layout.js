@@ -2,6 +2,7 @@ import "./globals.css";
 import Navbar from "./components/Navbar";
 
 export const metadata = {
+  ...(process.env.VERCEL_ENV === "preview" ? { robots: { index: false, follow: false } } : {}),
   metadataBase: new URL("https://mlbuildscarpentry.ca"),
 
   title: {
@@ -93,7 +94,7 @@ export default function RootLayout({ children }) {
     priceRange: "$$",
 
     description:
-      "MLBUILDS Carpentry specializes in custom decks, garages, framing, renovations, fences, pergolas, siding, exterior carpentry and interior finishing throughout Ottawa and surrounding areas.",
+      "MLBUILDS Carpentry specializes in custom decks, garages, framing, renovations, fences, pergolas, siding, exterior carpentry, finish carpentry and custom millwork throughout Ottawa and surrounding areas.",
 
     slogan: "Built with skill. Made to last.",
 

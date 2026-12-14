@@ -1,0 +1,97 @@
+import Image from "next/image";
+import Footer from "./Footer";
+import { services } from "../service-content";
+
+function FramingIllustration() {
+  return (
+    <svg className="ml-framing" viewBox="0 0 600 380" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+      <defs>
+        <pattern id="ml-drafting-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+          <path fill="none" stroke="#827269" strokeOpacity=".25" d="M20 0H0V20" />
+        </pattern>
+      </defs>
+      <path fill="#2d2724" d="M0 0h600v380H0z" />
+      <path fill="url(#ml-drafting-grid)" d="M0 0h600v380H0z" />
+      <g fill="none" stroke="#d8ae8c" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M110 310V172L286 72l122 69v169H110zm176-238v104l122-35m-122 35v134m122 0h82V203l-82-62M75 310h450M114 171l172 5" />
+        <path strokeOpacity=".48" d="M140 310V172m38 138V173m38 137V174m37 136V175m67 135V167m34 143V157m29 153V149m59 161V170m23 140V188M99 337h319m-306-14v27m296-27v27" />
+      </g>
+    </svg>
+  );
+}
+
+export function ServicePathways() {
+  return (
+    <div className="ml-pathways">
+      {services.map((service) => (
+        <a className="ml-pathway" key={service.slug} href={"/" + service.slug}>
+          <div className="ml-pathway-img">
+            {service.image ? <Image src={service.image} alt="" fill sizes="(max-width: 760px) 92vw, 32vw"
+              style={{objectFit:"cover",objectPosition:service.focus || "center"}} /> : <FramingIllustration />}
+          </div>
+          <div className="ml-pathway-label">
+            <span>{service.number}</span>
+            <strong>{service.name}</strong>
+            <span aria-hidden="true">↗</span>
+          </div>
+        </a>
+      ))}
+    </div>
+  );
+}
+
+export default function ServicePage({ service }) {
+  return (
+    <>
+      <main className="ml-service" id="home">
+        <section className="ml-service-hero">
+          <div className="ml-service-wrap ml-service-split">
+            <div>
+              <nav aria-label="Breadcrumb" className="ml-crumb">
+                <a href="/">Home</a><span aria-hidden="true">/</span><a href="/#services">Services</a>
+              </nav>
+              <p className="ml-kicker">MLBuilds Inc. / Red Seal Carpentry</p>
+              <h1>{service.title}</h1>
+              <p className="ml-service-lede">{service.lede}</p>
+              <div className="ml-service-actions">
+                <a className="ml-quote" href="/#contact">Request a free quote <span aria-hidden="true">↗</span></a>
+                <a className="ml-inline" href={service.image ? "#work" : "#scope"}>{service.image ? "See the work" : "Explore the services"} <span aria-hidden="true">↓</span></a>
+              </div>
+              <p className="ml-service-region">Ottawa · Orléans · Clarence-Rockland</p>
+            </div>
+            <figure className="ml-work" id="work">
+              <div className="ml-hero-image">
+                {service.image ? <Image src={service.image} alt={service.alt} fill priority sizes="(max-width: 850px) 92vw, 48vw"
+                  style={{objectFit:"cover", objectPosition:service.focus || "center"}} /> : <FramingIllustration />}
+              </div>
+              <figcaption>{service.caption}</figcaption>
+            </figure>
+          </div>
+        </section>
+        <section className="ml-service-wrap ml-scope" id="scope">
+          <p className="ml-kicker">Services / {service.number}</p>
+          <h2>What we can help with</h2>
+          <div className="ml-work-grid">
+            {service.work.map(([title, detail], index) => (
+              <article key={title}>
+                <span className="ml-kicker">0{index + 1}</span>
+                <h3>{title}</h3><p>{detail}</p>
+              </article>
+            ))}
+          </div>
+          <div className="ml-service-cta">
+            <div><h2>Tell us what you’re planning.</h2><p>{service.brief}</p></div>
+            <a className="ml-quote" href="/#contact">Request a free quote <span aria-hidden="true">↗</span></a>
+          </div>
+          <nav className="ml-related" aria-label="Other services">
+            {services.filter((other) => other.slug !== service.slug).map((other) => (
+              <a key={other.slug} href={"/" + other.slug}>{other.name} <span aria-hidden="true">↗</span></a>
+            ))}
+            <a href="/#projects">View project gallery <span aria-hidden="true">↗</span></a>
+          </nav>
+        </section>
+      </main>
+      <Footer />
+    </>
+  );
+}
