@@ -3,6 +3,7 @@ export const services = [
     slug: "renovations-additions",
     name: "Renovations & Additions",
     title: "Renovations & Additions in Ottawa",
+    seoTitle: "Ottawa Renovations, Additions & Framing | MLBuilds",
     lede: "From framing an addition to finishing a room you’ll use every day, we help homeowners make more of the space they have.",
     description: "Red Seal carpentry for renovations and additions in Ottawa, Orléans and Clarence-Rockland. Tell MLBuilds what you’re planning and request a free quote.",
     number: "01",
@@ -59,6 +60,7 @@ export const services = [
     slug: "custom-decks",
     name: "Custom Decks",
     title: "Custom Decks in Ottawa",
+    seoTitle: "Custom Deck Builder in Ottawa | MLBuilds",
     lede: "A new deck or a better layout for the one you have. We build outdoor spaces that fit your home and how you use your yard.",
     description: "Custom decks, deck rebuilds, railings and stairs in Ottawa, Orléans and Clarence-Rockland. Request a free quote from MLBuilds.",
     number: "04",
@@ -83,7 +85,7 @@ export const services = [
 export function serviceMetadata(service) {
   const url = "/" + service.slug;
   return {
-    title: service.title,
+    title: service.seoTitle ? { absolute: service.seoTitle } : service.title,
     description: service.description,
     alternates: { canonical: url },
     openGraph: {
