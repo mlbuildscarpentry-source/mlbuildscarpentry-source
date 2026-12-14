@@ -6,7 +6,9 @@ export const services = [
     lede: "From framing an addition to finishing a room you’ll use every day, we help homeowners make more of the space they have.",
     description: "Red Seal carpentry for renovations and additions in Ottawa, Orléans and Clarence-Rockland. Tell MLBuilds what you’re planning and request a free quote.",
     number: "01",
-    caption: "Illustration, not a project photo.",
+    image: "/images/projects/mlbuilds-interior-framing.webp",
+    focus: "center 42%",
+    caption: "Interior framing by MLBuilds.",
     work: [
       ["Home renovations", "Update a room or rework a layout, with careful carpentry around the parts of the house you’re keeping."],
       ["Addition framing", "Structural carpentry for new space, including the transitions between the addition and the existing house."],
