@@ -6,12 +6,12 @@ export const metadata = {
   metadataBase: new URL("https://mlbuildscarpentry.ca"),
 
   title: {
-    default: "Ottawa Renovations & Additions | MLBuilds Carpentry",
+    default: "Ottawa Carpentry & Renovations | MLBuilds",
     template: "%s | MLBUILDS Carpentry",
   },
 
   description:
-    "Red Seal carpentry for renovations, additions, garages and decks in Ottawa, Orléans, Clarence-Rockland and nearby communities. Request a free estimate from MLBuilds.",
+    "Red Seal carpenter serving Ottawa, Orléans and Clarence-Rockland. Structural framing, siding, finish carpentry, custom millwork and decks. Request a quote.",
 
   authors: [
     {
