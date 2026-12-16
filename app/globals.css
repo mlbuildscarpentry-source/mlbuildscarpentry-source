@@ -1176,3 +1176,5 @@ body { font-family:system-ui,-apple-system,"Segoe UI",sans-serif; }
  .footer-column a { min-height:40px; }
 }
 @media(prefers-reduced-motion:reduce) { .ml-related a { transition:none; } }
+
+.ml-interior-detail { margin:14px 0 0;max-width:65ch; }

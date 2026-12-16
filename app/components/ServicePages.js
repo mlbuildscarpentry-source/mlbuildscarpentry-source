@@ -56,12 +56,12 @@ export default function ServicePage({ service, projects }) {
               <nav aria-label="Breadcrumb" className="ml-crumb">
                 <a href="/">Home</a><span aria-hidden="true">/</span><a href="/#services">Services</a>
               </nav>
-              <p className="ml-kicker">MLBuilds Inc. / Red Seal Carpentry</p>
+              <p className="ml-kicker">{service.heroKicker || "MLBuilds Inc. / Red Seal Carpentry"}</p>
               <h1>{service.title}</h1>
               <p className="ml-service-lede">{service.lede}</p>
               <div className="ml-service-actions">
                 <a className="ml-quote" href="/#contact">Request a free quote <SiteArrow /></a>
-                <a className="ml-inline" href={projects ? "#deck-projects" : service.image ? "#work" : "#scope"}>{service.image ? "See the work" : "Explore the services"} <SiteArrow down /></a>
+                <a className="ml-inline" href={projects ? "#deck-projects" : service.galleryHeading ? "#service-gallery" : service.image ? "#work" : "#scope"}>{service.image ? "See the work" : "Explore the services"} <SiteArrow down /></a>
               </div>
               <p className="ml-service-region">Ottawa · Orléans · Clarence-Rockland</p>
             </div>
@@ -76,7 +76,7 @@ export default function ServicePage({ service, projects }) {
         </section>
         <section className="ml-service-wrap ml-scope" id="scope">
           <p className="ml-kicker">Services / {service.number}</p>
-          <h2>What we can help with</h2>
+          <h2>{service.scopeHeading || "What we can help with"}</h2>
           <div className="ml-work-grid">
             {service.work.map(([title, detail], index) => (
               <article key={title}>
@@ -88,12 +88,13 @@ export default function ServicePage({ service, projects }) {
           {projects || (service.gallery?.length > 0 && (
             <section className="ml-service-gallery" aria-labelledby="service-gallery">
               <p className="ml-kicker">Project details</p>
-              <h2 id="service-gallery">A closer look</h2>
+              <h2 id="service-gallery">{service.galleryHeading || "A closer look"}</h2>
+              {service.galleryIntro && <p>{service.galleryIntro}</p>}
               <div className="ml-service-gallery-grid">
                 {service.gallery.map((photo) => (
                   <figure className="ml-gallery-photo" key={photo.image}>
                     <div className="ml-gallery-img">
-                      <Image src={photo.image} alt={photo.alt} fill sizes="(max-width: 760px) 90vw, 42vw" style={{objectFit:"cover"}} />
+                      <Image src={photo.image} alt={photo.alt} fill sizes="(max-width: 760px) 90vw, 42vw" style={{objectFit:"cover", objectPosition:photo.focus || "center"}} />
                     </div>
                     <figcaption>{photo.caption}</figcaption>
                   </figure>
@@ -101,6 +102,35 @@ export default function ServicePage({ service, projects }) {
               </div>
             </section>
           ))}
+          {service.additionalProject && (
+            <section className="ml-service-gallery" aria-labelledby="ml-additional-project">
+              <p className="ml-kicker">{service.additionalProject.label}</p>
+              <h2 id="ml-additional-project">{service.additionalProject.title}</h2>
+              <div className="ml-service-gallery-grid">
+                <figure className="ml-gallery-photo">
+                  <div className="ml-gallery-img">
+                    <Image src={service.additionalProject.image} alt={service.additionalProject.alt} fill
+                      sizes="(max-width: 760px) 90vw, 70vw" style={{objectFit:"cover",objectPosition:"center 53%"}} />
+                  </div>
+                  <figcaption>{service.additionalProject.caption}</figcaption>
+                </figure>
+              </div>
+              <p className="ml-interior-detail">{service.additionalProject.detail}</p>
+              {service.additionalProject.details?.length > 0 && (
+                <div className="ml-service-gallery-grid">
+                  {service.additionalProject.details.map((photo) => (
+                    <figure className="ml-gallery-photo" key={photo.image}>
+                      <div className="ml-gallery-img">
+                        <Image src={photo.image} alt={photo.alt} fill sizes="(max-width: 760px) 90vw, 42vw"
+                          style={{objectFit:"cover", objectPosition:photo.focus || "center"}} />
+                      </div>
+                      <figcaption>{photo.caption}</figcaption>
+                    </figure>
+                  ))}
+                </div>
+              )}
+            </section>
+          )}
           <div className="ml-service-cta">
             <div><h2>Tell us what you’re planning.</h2><p>{service.brief}</p></div>
             <a className="ml-quote" href="/#contact">Request a free quote <SiteArrow /></a>
