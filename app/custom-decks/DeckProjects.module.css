@@ -1,0 +1,17 @@
+.projects { margin: clamp(36px, 6vw, 72px) 0 42px; scroll-margin-top: 108px; }
+.project { margin-top: 22px; padding: clamp(18px, 3vw, 32px); background: #fff; color: #272321; border: 1px solid #e9e0da; border-radius: 12px; }
+.project h3 { font-size: clamp(22px, 3vw, 33px); margin: 0 0 9px; line-height: 1.14; }
+.description { max-width: 67ch; margin: 0 0 19px; }
+.photos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.figure { min-width: 0; margin: 0; }
+.image { position: relative; aspect-ratio: 16 / 11; border-radius: 8px; overflow: hidden; background: #382e28; }
+.figure figcaption { font-size: .87rem; margin: 8px 0 0; line-height: 1.35; }
+.review { margin: 20px 0 0; border-left: 3px solid #a96c42; padding: 10px 16px; background: #f7f2ed; }
+.review span { color: #8b4d24; letter-spacing: 2px; }
+.review p { margin: 3px 0 6px; }
+.review cite { font-style: normal; font-size: .88rem; }
+@media (max-width: 760px) {
+ .photos { grid-template-columns: 1fr 1fr; gap: 12px; }
+ .figure:first-child { grid-column: 1 / -1; }
+ .figure figcaption { font-size: .82rem; }
+}
