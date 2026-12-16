@@ -80,6 +80,64 @@ export const services = [
     ],
     brief: "Send a wide photo of your yard or existing deck, rough dimensions and your town. If you have a material or layout in mind, send that too.",
   },
+  {
+    slug: "high-performance-carpentry",
+    name: "High-Performance Carpentry",
+    title: "A more comfortable home, year-round.",
+    heroKicker: "High-Performance Carpentry / Red Seal",
+    scopeHeading: "The work behind the comfort",
+    seoTitle: "High-Performance Carpentry & Air Sealing in Ottawa | MLBuilds",
+    description: "Comfort-focused carpentry for Ottawa-area homes. MLBuilds handles air sealing, insulation, vapour retarders and exterior water management.",
+    lede: "Fewer drafts and more even temperatures from room to room. Comfort is a big reason people choose Net Zero Ready, Net Zero or Passive House. MLBuilds brings hands-on experience from high-performance projects to the carpentry behind that comfort, from air sealing to insulation.",
+    number: "05",
+    image: "/images/projects/tedder-base-flashing.webp",
+    alt: "Taped blue weather barrier meeting black base flashing around a bay window",
+    caption: "Tedder exterior retrofit: exterior air and weather barrier detailing and base flashing by MLBuilds. General contractor: The Conscious Builder.",
+    focus: "center 41%",
+    galleryHeading: "Tedder exterior retrofit",
+    galleryIntro: "Exterior envelope work by MLBuilds as a subcontractor to The Conscious Builder.",
+    additionalProject: {
+      title: "Clarence Creek basement renovation",
+      label: "Interior air barrier & vapour retarder",
+      image: "/images/projects/clarence-creek-interior-membrane.webp",
+      alt: "A carpenter installs SIGA Majrex 200 below exposed mineral wool batts in a framed basement wall",
+      caption: "Mineral wool batts between the studs, with SIGA Majrex 200 going in on the room side before drywall.",
+      details: [
+        {
+          image: "/images/projects/clarence-creek-window-air-seal.webp",
+          alt: "Green tape sealing the interior membrane to the basement window opening",
+          caption: "Taped connection between the interior membrane and the window opening.",
+          focus: "center 42%",
+        },
+        {
+          image: "/images/projects/clarence-creek-joist-air-seal.webp",
+          alt: "Interior membrane taped at seams and around floor joists at the top of the basement wall",
+          caption: "Taped seams and transitions around the floor joists keep the air barrier continuous at the top of the wall.",
+          focus: "center 17%",
+        },
+      ],
+      detail: "The membrane helps control air leakage when sealed and manages vapour movement. It can allow the wall to dry toward the room when conditions allow. Foundation leaks and drainage still need to be addressed separately.",
+    },
+    gallery: [
+      {
+        image: "/images/projects/tedder-rainscreen-strapping.webp",
+        alt: "Wood rainscreen strapping being installed beside a door",
+        caption: "Rainscreen strapping creates a space behind the siding. If rain gets past the siding, the gap lets it drain and gives the assembly room to dry.",
+      },
+      {
+        image: "/images/projects/tedder-rainscreen-insect-screen.webp",
+        alt: "Perforated metal insect screen above flashing at the head of a window",
+        caption: "The perforated insect screen helps keep bugs out without closing off drainage or airflow. At this opening, the flashing ties back to the water-resistive barrier so water can drain out over the window.",
+        focus: "center 44%",
+      },
+    ],
+    work: [
+      ["Exterior air and weather barriers", "Install and tape the exterior primary air barrier and water-resistive barrier (WRB), with attention to seams and transitions around openings and at the base of walls."],
+      ["Rainscreens and water management", "Install strapping, insect screens and flashing that work together to drain water back outside and allow drying behind the cladding."],
+      ["Interior air barrier and vapour retarder", "Install and detail interior air barrier and vapour retarder layers where the wall design calls for them, including seams, penetrations and changes in material."],
+    ],
+    brief: "Tell us where you’re feeling drafts or cold spots, or send drawings for your upcoming build. We can talk through the carpentry and envelope work you need.",
+  },
 ];
 
 export function serviceMetadata(service) {
