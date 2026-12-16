@@ -2,6 +2,12 @@ import Image from "next/image";
 import Footer from "./Footer";
 import { services } from "../service-content";
 
+function SiteArrow({ down = false }) {
+  return <svg aria-hidden="true" focusable="false" className="ml-site-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+    {down ? <path d="M12 5v14m-5-5 5 5 5-5" /> : <path d="M5 12h14m-5-5 5 5-5 5" />}
+  </svg>;
+}
+
 function FramingIllustration() {
   return (
     <svg className="ml-framing" viewBox="0 0 600 380" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
@@ -32,7 +38,7 @@ export function ServicePathways() {
           <div className="ml-pathway-label">
             <span>{service.number}</span>
             <strong>{service.name}</strong>
-            <span aria-hidden="true">↗</span>
+            <SiteArrow />
           </div>
         </a>
       ))}
@@ -54,8 +60,8 @@ export default function ServicePage({ service, projects }) {
               <h1>{service.title}</h1>
               <p className="ml-service-lede">{service.lede}</p>
               <div className="ml-service-actions">
-                <a className="ml-quote" href="/#contact">Request a free quote <span aria-hidden="true">↗</span></a>
-                <a className="ml-inline" href={projects ? "#deck-projects" : service.image ? "#work" : "#scope"}>{service.image ? "See the work" : "Explore the services"} <span aria-hidden="true">↓</span></a>
+                <a className="ml-quote" href="/#contact">Request a free quote <SiteArrow /></a>
+                <a className="ml-inline" href={projects ? "#deck-projects" : service.image ? "#work" : "#scope"}>{service.image ? "See the work" : "Explore the services"} <SiteArrow down /></a>
               </div>
               <p className="ml-service-region">Ottawa · Orléans · Clarence-Rockland</p>
             </div>
@@ -97,13 +103,18 @@ export default function ServicePage({ service, projects }) {
           ))}
           <div className="ml-service-cta">
             <div><h2>Tell us what you’re planning.</h2><p>{service.brief}</p></div>
-            <a className="ml-quote" href="/#contact">Request a free quote <span aria-hidden="true">↗</span></a>
+            <a className="ml-quote" href="/#contact">Request a free quote <SiteArrow /></a>
           </div>
-          <nav className="ml-related" aria-label="Other services">
-            {services.filter((other) => other.slug !== service.slug).map((other) => (
-              <a key={other.slug} href={"/" + other.slug}>{other.name} <span aria-hidden="true">↗</span></a>
-            ))}
-            <a href="/#projects">View project gallery <span aria-hidden="true">↗</span></a>
+          <nav className="ml-related" aria-labelledby="ml-related-title">
+            <h2 id="ml-related-title">Explore more of our work</h2>
+            <div className="ml-related-grid">
+              {services.filter((other) => other.slug !== service.slug).map((other) => (
+                <a key={other.slug} href={"/" + other.slug}>
+                  <span>{other.name}</span><span className="ml-related-icon"><SiteArrow /></span>
+                </a>
+              ))}
+              <a href="/#projects"><span>View project gallery</span><span className="ml-related-icon"><SiteArrow /></span></a>
+            </div>
           </nav>
         </section>
       </main>
