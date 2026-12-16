@@ -79,6 +79,19 @@ export default function ContactForm() {
       </label>
 
       <label>
+        How did you hear about us? (optional)
+        <select name="referral_source" defaultValue="">
+          <option value="">Choose one</option>
+          <option>Google Search or Maps</option>
+          <option>Instagram</option>
+          <option>Facebook</option>
+          <option>Referral</option>
+          <option>Truck or yard sign</option>
+          <option>Other</option>
+        </select>
+      </label>
+
+      <label>
         What are you planning?
         <textarea name="message" placeholder="A few details about the work and your timing" rows={4} required />
       </label>
