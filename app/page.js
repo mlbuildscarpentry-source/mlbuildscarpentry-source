@@ -103,10 +103,13 @@ export default function Home() {
         <div className="trust-grid" tabIndex={0} role="group" aria-label="Credentials and service area">
           {trustItems.map((item) => (
             <div className="trust-item" key={item}>
-              <span className="trust-mark">◆</span>
+              <span className="trust-mark" aria-hidden="true" />
               <span>{item}</span>
             </div>
           ))}
+        </div>
+        <div className="trust-swipe" aria-hidden="true">
+          Swipe to explore <span>↔</span>
         </div>
       </section>
 
