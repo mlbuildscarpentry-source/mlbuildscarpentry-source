@@ -100,7 +100,7 @@ export default function Home() {
         {/* TRUST STRIP */}
 
       <section className="trust-strip" aria-label="Why choose MLBUILDS">
-        <div className="trust-grid">
+        <div className="trust-grid" tabIndex={0} role="group" aria-label="Credentials and service area">
           {trustItems.map((item) => (
             <div className="trust-item" key={item}>
               <span className="trust-mark">◆</span>
