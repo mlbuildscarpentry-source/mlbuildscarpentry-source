@@ -370,25 +370,19 @@ TRUST STRIP
   justify-content: space-between;
   align-items: center;
   flex-wrap: nowrap;
-  border-top: 1px solid rgba(255,255,255,.12);
-  border-bottom: 1px solid rgba(255,255,255,.12);
 }
 
 .trust-item {
   flex: 1;
-  min-height: 70px;
-  padding: 18px 10px;
+  min-height: 58px;
+  padding: 12px 10px;
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 10px;
+  gap: 9px;
   text-align: center;
   font-weight: 600;
   white-space: nowrap;
-}
-
-.trust-item:last-child {
-  border-right: none;
 }
 
 .trust-grid:focus-visible {
@@ -397,8 +391,14 @@ TRUST STRIP
 }
 
 .trust-mark {
-  color: var(--cedar);
-  font-size: 0.72rem;
+  flex: 0 0 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #c19b70;
+}
+
+.trust-swipe {
+  display: none;
 }
 
 /* =========================
@@ -832,6 +832,8 @@ RESPONSIVE
     justify-content: flex-start;
     overflow-x: auto;
     overscroll-behavior-x: contain;
+    scrollbar-width: thin;
+    scrollbar-color: #876b52 transparent;
   }
 
   .trust-item {
@@ -849,6 +851,33 @@ RESPONSIVE
 
   .footer-grid {
     grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .trust-item {
+    min-height: 43px;
+    padding-block: 8px;
+    font-size: 0.9375rem;
+  }
+
+  .trust-swipe {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 7px;
+    padding: 0 7vw 5px;
+    color: #d5b898;
+    font-size: 0.625rem;
+    line-height: 1.3;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  .trust-swipe span {
+    font-size: 0.875rem;
+    line-height: 1;
   }
 }
 
@@ -949,10 +978,6 @@ RESPONSIVE
 
   .hero {
     min-height: 720px;
-  }
-
-  .trust-item {
-    min-height: 72px;
   }
 
   .section {
@@ -1143,7 +1168,7 @@ body { font-family:system-ui,-apple-system,"Segoe UI",sans-serif; }
 .nav-links a { letter-spacing:.015em; }
 :is(.nav-cta,.button,.ml-quote,.contact-form button) { border-radius:10px; min-height:46px; }
 :is(a,button,input,select,textarea):focus-visible { outline:3px solid #a96b3e; outline-offset:3px; }
-.trust-strip { border-block:1px solid #dad0c5; }
+.trust-strip { border-block:1px solid #af957966; }
 :is(.ml-pathway,.service-card,.gallery-card,.testimonial-card,.contact-form) { border-radius:14px; }
 .ml-pathway { box-shadow:0 10px 24px #34231a19; }
 .ml-pathway-img { aspect-ratio:1.8/1; }
