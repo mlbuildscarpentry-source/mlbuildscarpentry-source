@@ -108,9 +108,6 @@ export default function Home() {
             </div>
           ))}
         </div>
-        <div className="trust-swipe" aria-hidden="true">
-          Swipe to explore <span>↔</span>
-        </div>
       </section>
 
       {/* SERVICES */}

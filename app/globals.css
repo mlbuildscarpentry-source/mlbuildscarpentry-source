@@ -397,10 +397,6 @@ TRUST STRIP
   background: #c19b70;
 }
 
-.trust-swipe {
-  display: none;
-}
-
 /* =========================
 SERVICES
 ========================= */
@@ -861,24 +857,6 @@ RESPONSIVE
     font-size: 0.9375rem;
   }
 
-  .trust-swipe {
-    display: flex;
-    align-items: center;
-    justify-content: flex-end;
-    gap: 7px;
-    padding: 0 7vw 5px;
-    color: #d5b898;
-    font-size: 0.625rem;
-    line-height: 1.3;
-    font-weight: 600;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-  }
-
-  .trust-swipe span {
-    font-size: 0.875rem;
-    line-height: 1;
-  }
 }
 
 @media (max-width: 760px) {
@@ -1209,3 +1187,33 @@ body { font-family:system-ui,-apple-system,"Segoe UI",sans-serif; }
 @media(prefers-reduced-motion:reduce) { .ml-related a { transition:none; } }
 
 .ml-interior-detail { margin:14px 0 0;max-width:65ch; }
+
+/* Soft mineral finishes keep the photography and dark sections unchanged. */
+:root {
+  --stone-ground: #e0dcd5;
+  --stone-inset: #d7d2c9;
+  --stone-panel: #eae5dc;
+  --stone-field: #f0ece5;
+  --stone-line: #c5bbae;
+  --stone-muted: #524b44;
+  --stone-accent: #744729;
+  --cream: var(--stone-ground);
+  --ml-edge: var(--stone-line);
+}
+.section-light { background: var(--stone-ground); }
+.about-section { background: var(--stone-inset); }
+.testimonial-section { background: var(--stone-ground); }
+:is(.service-card,.testimonial-card,.contact-form,.ml-work-grid article,.ml-related a) {
+  background: var(--stone-panel);
+}
+:is(.service-card:hover,.ml-related a:hover) { background: var(--stone-field); }
+:is(.section-heading p,.service-card p,.about-copy p,.testimonial-author,.ml-gallery-photo figcaption) {
+  color: var(--stone-muted);
+}
+:is(.section-light,.about-section) .cedar-text,
+:is(.section-light .service-number,.testimonial-card .stars) { color: var(--stone-accent); }
+.contact-form :is(input:not([type="radio"]),select,textarea) {
+  background: var(--stone-field);
+  border-color: #8f8374;
+}
+.contact-form :is(input:not([type="radio"]),select,textarea):focus { border-color: var(--stone-accent); }
