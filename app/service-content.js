@@ -92,9 +92,9 @@ export const services = [
     number: "05",
     image: "/images/projects/tedder-base-flashing.webp",
     alt: "Taped blue weather barrier meeting black base flashing around a bay window",
-    caption: "Tedder exterior retrofit: exterior air and weather barrier detailing and base flashing by MLBuilds. General contractor: The Conscious Builder.",
+    caption: "Exterior air sealing and flashing retrofit: exterior air and weather barrier detailing and base flashing by MLBuilds. General contractor: The Conscious Builder.",
     focus: "center 41%",
-    galleryHeading: "Tedder exterior retrofit",
+    galleryHeading: "Exterior air sealing and flashing retrofit",
     galleryIntro: "Exterior envelope work by MLBuilds as a subcontractor to The Conscious Builder.",
     additionalProject: {
       title: "Clarence Creek basement renovation",
