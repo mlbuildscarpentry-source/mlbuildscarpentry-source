@@ -28,6 +28,7 @@ export const services = [
     alt: "Horizontal Cape Cod siding and wood trim around a black window with the glass blurred for privacy",
     caption: "Cape Cod siding and exterior trim by MLBuilds. General contractor: The Conscious Builder. Window glass blurred for privacy.",
     focus: "center 51%",
+    heroTransform: "rotate(-2.4deg) scale(1.07)",
     gallery: [
       { image: "/images/IMG_6562.JPG", alt: "Curved timber canopy over an exterior door", caption: "Exterior carpentry detail: a curved timber canopy over a finished entry." },
     ],

@@ -68,7 +68,7 @@ export default function ServicePage({ service, projects }) {
             <figure className="ml-work" id="work">
               <div className="ml-hero-image">
                 {service.image ? <Image src={service.image} alt={service.alt} fill priority sizes="(max-width: 850px) 92vw, 48vw"
-                  style={{objectFit:"cover", objectPosition:service.focus || "center"}} /> : <FramingIllustration />}
+                  style={{objectFit:"cover", objectPosition:service.focus || "center", transform:service.heroTransform}} /> : <FramingIllustration />}
               </div>
               <figcaption>{service.caption}</figcaption>
             </figure>
