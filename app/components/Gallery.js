@@ -1,6 +1,6 @@
 const projects = [
   {
-    image: "/images/IMG_4251.JPG",
+    image: "/images/projects/home-deck-upright.webp",
     title: "Backyard deck with wide stairs",
     alt: "Wood deck with wide steps between two levels",
     detail: "Wide steps connect the two deck levels and leave room to move between them.",
@@ -13,7 +13,7 @@ const projects = [
     detail: "Diagonal boards add privacy beside the stair landing and give the screen a finished look.",
   },
   {
-    image: "/images/IMG_6562.JPG",
+    image: "/images/projects/home-canopy-upright.webp",
     title: "Timber entry canopy",
     alt: "Curved wood canopy above an exterior door, topped with green roofing",
     detail: "The curved wood finish follows the shape of the canopy above the doorway.",
