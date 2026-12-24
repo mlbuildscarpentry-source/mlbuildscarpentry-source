@@ -1,4 +1,5 @@
 import "./globals.css";
+import "./approved-palette.css";
 import Navbar from "./components/Navbar";
 
 export const metadata = {

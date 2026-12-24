@@ -1,0 +1,28 @@
+/* Owner-approved colour-only update: darker warm stone #DAD4CA, charcoal #252522 and copper #9A5B3C. Existing service layouts, navigation and forms unchanged. */
+:root {
+ --charcoal:#252522;--charcoal2:#252522;--cedar:#9A5B3C;--cedarDark:#9A5B3C;
+ --cream:#DAD4CA;--text:#252522;--stone-ground:#DAD4CA;--stone-inset:#D0C8BC;
+ --stone-panel:#E4DED4;--stone-field:#EEE9E1;--stone-line:#B8AD9F;--stone-muted:#514B44;
+ --stone-accent:#79472F;--ml-edge:#B8AD9F;
+}
+body {background:#DAD4CA;color:#252522}
+.site-nav {background:#1E1E1C;border-bottom-color:#252522}
+.nav-links a:not(.nav-cta):hover {color:#E2B396}
+:is(.nav-links .nav-cta,.button-primary,.contact-form button) {background:#9A5B3C;color:white}
+:is(.nav-links .nav-cta,.button-primary,.contact-form button):hover {background:#79472F;color:white}
+:is(a,button,input,select,textarea):focus-visible {outline-color:#9A5B3C}
+.footer {background:#252522;border-top-color:#B8AD9F}
+.ml-service-hero {background:#252522;color:white}
+.ml-service .ml-kicker {color:#E2B396}
+.ml-scope .ml-kicker {color:#79472F}
+.ml-service .ml-hero-image,.ml-service .ml-gallery-img {background:#252522}
+.ml-service :is(.ml-crumb,.ml-service-lede,.ml-service-region,.ml-work figcaption) {color:#EEE9E1}
+.ml-service .ml-quote,.ml-service .ml-service-cta .ml-quote {background:#9A5B3C;color:#fff}
+.ml-service .ml-quote:hover,.ml-service .ml-service-cta .ml-quote:hover {background:#79472F;color:#fff}
+.ml-service .ml-work-grid article,.ml-service .ml-related a {background:#E4DED4;border-color:#B8AD9F;color:#252522}
+.ml-service .ml-work-grid article .ml-kicker {background:#EEE9E1;color:#79472F}
+.ml-service .ml-work-grid p,.ml-service .ml-gallery-photo figcaption,.ml-service .ml-interior-detail {color:#514B44}
+.ml-service .ml-service-cta {background:#252522;color:#fff}
+.ml-service .ml-service-cta p {color:#EEE9E1}
+.ml-service .ml-related a:hover {background:#EEE9E1;border-color:#9A5B3C}
+.ml-service .ml-related-icon {background:#EEE9E1;color:#79472F}

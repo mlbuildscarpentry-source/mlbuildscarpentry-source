@@ -34,7 +34,7 @@ export const services = [
     gallery: [
       { image: "/images/projects/cape-cod-vertical-wall-clean.webp", focus: "center 47%", alt: "Vertical Cape Cod siding along three black-trimmed windows", caption: "Vertical Cape Cod siding and exterior trim installed by MLBuilds. General contractor: The Conscious Builder. Ground litter digitally removed." },
       { image: "/images/projects/cape-cod-window-head-detail.webp", focus: "center 62%", alt: "Window head flashing and ventilation screen beside wood siding strapping", caption: "Window head flashing and rainscreen detailing during the Cape Cod siding installation by MLBuilds. General contractor: The Conscious Builder." },
-      { image: "/images/IMG_6562.JPG", alt: "Curved timber canopy over an exterior door", caption: "Exterior carpentry detail: a curved timber canopy over a finished entry." },
+      { image: "/images/projects/home-canopy-upright.webp", alt: "Curved timber canopy over an exterior door", caption: "Exterior carpentry detail: a curved timber canopy over a finished entry." },
     ],
     work: [
       ["Siding installation & replacement", "New siding and siding upgrades. We can talk through the scope, material and existing conditions before pricing."],

@@ -1,41 +1,17 @@
-import { ServicePathways } from "./components/ServicePages";
+import { services as servicePages } from "./service-content";
+import "./simple-home.css";
 import Footer from "./components/Footer";
 import Gallery from "./components/Gallery";
+
 import ContactForm from "./components/ContactForm";
 
-const services = [
-  {
-    number: "01",
-    title: "Renovations & Additions",
-    text: "Interior and exterior renovations, addition framing and the finish work that ties it all together.",
-  },
-  {
-    number: "02",
-    title: "Garages & Framing",
-    text: "Custom garages and structural carpentry for additions, renovations and new builds.",
-  },
-  {
-    number: "03",
-    title: "Custom Decks",
-    text: "Pressure-treated, cedar and composite decks built to fit your home and yard.",
-  },
-  {
-    number: "04",
-    title: "Exterior Carpentry",
-    text: "Siding, exterior trim, privacy screens, fences, railings and stairs.",
-  },
-  {
-    number: "05",
-    title: "Finish Carpentry & Custom Millwork",
-    text: "Trim, built-ins, cabinetry, feature walls and custom interior details.",
-  },
-  {
-    number: "06",
-    title: "Pergolas & Outdoor Structures",
-    text: "Custom carpentry for outdoor spaces, from shade structures to covered entries.",
-  },
-];
-
+const descriptions = {
+ "renovations-additions":"Renovations, additions, garages and structural framing.",
+ "siding-exterior":"Siding, exterior finishing, fences, railings and stairs.",
+ "finish-carpentry-millwork":"Custom cabinetry, built-ins, feature walls and interior finishing.",
+ "custom-decks":"Pressure-treated, cedar and composite decks, pergolas and privacy screens.",
+ "high-performance-carpentry":"Air sealing, insulation and water management for year-round comfort."
+};
 const trustItems = [
   "Red Seal Carpenter",
   "Fully Insured",
@@ -45,7 +21,7 @@ const trustItems = [
 
 export default function Home() {
   return (
-    <main>
+    <main className="simple-home">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"WebSite","name":"MLBuilds Carpentry","alternateName":"ML Builds","url":"https://mlbuildscarpentry.ca/"}) }} />
 
       {/* HERO */}
@@ -54,7 +30,7 @@ export default function Home() {
 
         <img
           src="/images/hero.jpg"
-          alt="MLBUILDS Carpentry"
+          alt="Finished wood slat partition beside an open kitchen"
           className="hero-image"
         />
 
@@ -71,9 +47,7 @@ export default function Home() {
           </h1>
 
           <p className="hero-copy">
-            From renovating your home to framing an addition or building a garage,
-            MLBuilds brings hands-on Red Seal carpentry to Ottawa, Orléans,
-            Clarence-Rockland and nearby communities.
+            Carpentry for renovations, additions, decks and more. Serving Ottawa, Orléans, Clarence-Rockland and surrounding areas.
           </p>
 
           <div className="hero-actions">
@@ -110,50 +84,79 @@ export default function Home() {
         </div>
       </section>
 
-      {/* SERVICES */}
-
       <section className="section section-light" id="services">
+        <div className="section-heading"><h2>Our Services</h2><p>From structural framing to the finishing details.</p></div>
+        <div className="simple-services">
+          {servicePages.map(service => (
+            <a className="simple-service" key={service.slug} href={"/"+service.slug}>
+              <div className="simple-service-photo"><img src={service.thumbnailImage || service.image} alt={service.alt || service.name} style={{objectPosition:service.thumbnailFocus || service.focus || "center"}} loading="lazy" /></div>
+              <div className="simple-service-copy"><h3>{service.name} <span aria-hidden="true">→</span></h3><p>{descriptions[service.slug]}</p>
+                {(service.slug==="siding-exterior" || service.slug==="high-performance-carpentry") && <small>MLBuilds carpentry · GC: The Conscious Builder{service.slug==="siding-exterior"?" · Ground litter digitally removed.":""}</small>}
+              </div>
+            </a>
+          ))}
+        </div>
+      </section>
+      {/* PROJECTS */}
 
-        <div className="section-heading">
+      <section className="section projects-section" id="projects">
 
-          <p className="eyebrow cedar-text">
-            Our Services
-          </p>
+        <div className="projects-heading">
 
-          <h2>
-            Quality carpentry for every stage of your project.
-          </h2>
+          <div>
+
+            <p className="eyebrow cedar-text">
+              Our Work
+            </p>
+
+            <h2>
+              Featured Projects
+            </h2>
+
+          </div>
 
           <p>
-            From structural work to the finishing details,
-            MLBUILDS delivers practical, durable solutions
-            with a clean professional result.
+            Real work, built with care.
           </p>
 
         </div>
 
-        <ServicePathways />
+        <Gallery />
 
-        <div className="services-grid">
+      </section>
+      {/* TESTIMONIAL */}
 
-          {services.map((service) => (
+      <section className="section testimonial-section" id="testimonial">
 
-            <article
-              className="service-card"
-              key={service.title}
-            >
+        <div className="testimonial-card">
 
-              <span className="service-number">
-                {service.number}
-              </span>
+          <div
+            className="stars"
+            aria-label="Five-star testimonial"
+          >
+            ★★★★★
+          </div>
 
-              <h3>{service.title}</h3>
+          <blockquote>
+            "Marcel built our deck expansion and we are more than thrilled
+            with the finished product. His attention to detail is
+            remarkable! We highly recommend MLBUILDS for any projects.
+            You will not be disappointed."
+          </blockquote>
 
-              <p>{service.text}</p>
+          <div className="testimonial-author">
 
-            </article>
+            <strong>Dennis Britt</strong>
 
-          ))}
+            <span>
+              Deck Expansion • Ottawa, ON
+            </span>
+
+            <span className="verified-review">
+              ✓ Verified Google Review
+            </span>
+
+          </div>
 
         </div>
 
@@ -202,71 +205,6 @@ export default function Home() {
 
       </section>
 
-      {/* PROJECTS */}
-
-      <section className="section projects-section" id="projects">
-
-        <div className="projects-heading">
-
-          <div>
-
-            <p className="eyebrow cedar-text">
-              Our Work
-            </p>
-
-            <h2>
-              Featured Projects
-            </h2>
-
-          </div>
-
-          <p>
-            A closer look at the stairs, privacy screens and exterior details
-            in our project gallery.
-          </p>
-
-        </div>
-
-        <Gallery />
-
-      </section>
-      {/* TESTIMONIAL */}
-
-      <section className="section testimonial-section" id="testimonial">
-
-        <div className="testimonial-card">
-
-          <div
-            className="stars"
-            aria-label="Five-star testimonial"
-          >
-            ★★★★★
-          </div>
-
-          <blockquote>
-            "Marcel built our deck expansion and we are more than thrilled
-            with the finished product. His attention to detail is
-            remarkable! We highly recommend MLBUILDS for any projects.
-            You will not be disappointed."
-          </blockquote>
-
-          <div className="testimonial-author">
-
-            <strong>Dennis Britt</strong>
-
-            <span>
-              Deck Expansion • Ottawa, ON
-            </span>
-
-            <span className="verified-review">
-              ✓ Verified Google Review
-            </span>
-
-          </div>
-
-        </div>
-
-      </section>
       {/* CONTACT */}
 
       <section className="section contact-section" id="contact">
