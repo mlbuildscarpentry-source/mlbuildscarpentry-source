@@ -32,8 +32,8 @@ export function ServicePathways() {
       {services.map((service) => (
         <a className="ml-pathway" key={service.slug} href={"/" + service.slug}>
           <div className="ml-pathway-img">
-            {service.image ? <Image src={service.image} alt="" fill sizes="(max-width: 760px) 92vw, 32vw"
-              style={{objectFit:"cover",objectPosition:service.focus || "center"}} /> : <FramingIllustration />}
+            {service.image ? <Image src={service.thumbnailImage || service.image} alt="" fill sizes="(max-width: 760px) 92vw, 32vw"
+              style={{objectFit:"cover",objectPosition:service.thumbnailFocus || service.focus || "center"}} /> : <FramingIllustration />}
           </div>
           <div className="ml-pathway-label">
             <span>{service.number}</span>
