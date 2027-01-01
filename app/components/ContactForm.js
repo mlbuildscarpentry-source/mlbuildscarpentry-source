@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { beginQuoteMeasurement, markQuoteSuccess } from "./meta-measurement";
 
 const quoteEndpoint = "https://formspree.io/f/mnjekapn";
 const productionHosts = ["mlbuildscarpentry.ca", "www.mlbuildscarpentry.ca"];
@@ -9,6 +10,9 @@ export default function ContactForm() {
   const [contact, setContact] = useState("email");
   const [isLive, setIsLive] = useState(false);
   const [previewSubmitted, setPreviewSubmitted] = useState(false);
+  const [status, setStatus] = useState("idle");
+  const submitting = useRef(false);
+  const completed = useRef(false);
 
   useEffect(() => {
     setIsLive(productionHosts.includes(window.location.hostname));
@@ -19,10 +23,44 @@ export default function ContactForm() {
       className="contact-form"
       action={isLive ? quoteEndpoint : undefined}
       method="POST"
-      onSubmit={(event) => {
+      aria-busy={status === "sending"}
+      onSubmit={async (event) => {
+        event.preventDefault();
         if (!isLive) {
-          event.preventDefault();
           setPreviewSubmitted(true);
+          return;
+        }
+        if (submitting.current || completed.current) return;
+        submitting.current = true;
+        setStatus("sending");
+        const form = event.currentTarget;
+        let measurement = null;
+        try { measurement = beginQuoteMeasurement(); } catch { /* optional only */ }
+        try {
+          const data = new FormData(form);
+          const campaign = new URLSearchParams(window.location.search);
+          if (measurement && campaign.get("utm_source") === "meta" && campaign.get("utm_medium") === "paid_social" && campaign.get("utm_campaign") === "spring_decks_test") {
+            data.set("ad_source", "Meta paid social");
+            data.set("ad_campaign", "spring_decks_test");
+          }
+          const response = await fetch(quoteEndpoint, {
+            method: "POST",
+            body: data,
+            headers: { Accept: "application/json" },
+          });
+          const body = await response.json();
+          if (!response.ok || response.redirected || !body || body.ok !== true || body.error || body.errors?.length) {
+            throw new Error("Unconfirmed submission");
+          }
+          completed.current = true;
+          setStatus("success");
+          form.reset();
+          setContact("email");
+          try { markQuoteSuccess(measurement); } catch { /* never retry an accepted quote */ }
+        } catch {
+          setStatus("error");
+        } finally {
+          submitting.current = false;
         }
       }}
     >
@@ -96,7 +134,21 @@ export default function ContactForm() {
         <textarea name="message" placeholder="A few details about the work and your timing" rows={4} required />
       </label>
 
-      <button type="submit">Request a Quote</button>
+      <button type="submit" disabled={status === "sending" || status === "success"}>
+        {status === "sending" ? "Sending…" : "Request a Quote"}
+      </button>
+      {status === "success" && (
+        <div className="form-note" role="status">
+          <p>Thank you! Your quote request was sent.</p>
+          <button type="button" className="ml-another-quote" onClick={() => {
+            completed.current = false;
+            setStatus("idle");
+          }}>Send another request</button>
+        </div>
+      )}
+      {status === "error" && (
+        <p className="form-note" role="alert">We could not confirm your request. Your details are still here. Please try again or contact us by email if you’re unsure whether it was received.</p>
+      )}
 
       {!isLive && (
         <p className="form-note" role="status">
