@@ -1,3 +1,4 @@
+import QuoteLink from "./QuoteLink";
 export default function Navbar() {
   return (
     <nav className="site-nav">
@@ -14,9 +15,9 @@ export default function Navbar() {
         <a href="/#services">Services</a>
         <a href="/#projects">Projects</a>
         <a href="/#about">About</a>
-        <a href="/#contact" className="nav-cta">
+        <QuoteLink className="nav-cta">
           Free Quote
-        </a>
+        </QuoteLink>
       </div>
     </nav>
   );
