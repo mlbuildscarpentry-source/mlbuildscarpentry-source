@@ -1217,3 +1217,20 @@ body { font-family:system-ui,-apple-system,"Segoe UI",sans-serif; }
   border-color: #8f8374;
 }
 .contact-form :is(input:not([type="radio"]),select,textarea):focus { border-color: var(--stone-accent); }
+
+/* Optional ad measurement: no preselected or visually preferred choice. */
+.ml-consent { position:fixed; z-index:1000; left:16px; right:16px; bottom:16px; max-width:760px; margin:0 auto; background:#25221e; color:#fff; border:1px solid #c5ae98; border-radius:12px; padding:18px; box-shadow:0 6px 32px #1a181550; max-height:calc(100dvh - 32px); overflow:auto; }
+.ml-consent h2 { margin:0 0 8px; color:#fff; font-size:1.18rem; line-height:1.35; }
+.ml-consent p { color:#f3eee9; margin:0 0 10px; font-size:.94rem; line-height:1.45; }
+.ml-consent-actions { display:flex; gap:10px; justify-content:flex-end; }
+.ml-consent-actions button { display:block; min-width:112px; min-height:44px; flex:0 1 150px; border:1px solid #d9c4b2; border-radius:8px; font:inherit; font-weight:600; background:#f5ede5; color:#251d17; cursor:pointer; }
+.ml-consent-actions button:hover { background:#e8dacc; }
+.ml-consent-actions button:focus-visible, .ml-privacy-preferences:focus-visible, .ml-privacy-footer summary:focus-visible { outline:3px solid #e7b67e; outline-offset:3px; }
+.ml-privacy-footer { display:flex; align-items:center; flex-wrap:wrap; justify-content:center; gap:14px; margin-top:12px; color:inherit; }
+.ml-privacy-footer details { max-width:760px; text-align:left; }
+.ml-privacy-footer summary, .ml-privacy-preferences { cursor:pointer; color:inherit; text-decoration:underline; }
+.ml-privacy-footer details p { margin:12px 0; color:inherit; line-height:1.5; }
+.ml-privacy-footer details a { color:inherit; text-decoration:underline; }
+.ml-privacy-preferences { background:none; border:0; padding:6px 0; font:inherit; }
+.contact-form button:disabled { cursor:not-allowed; opacity:.65; }
+@media(max-width:600px) { .ml-consent {left:8px;right:8px;bottom:8px;padding:14px;max-height:calc(100dvh - 16px);} .ml-consent-actions button {flex:1; min-width:0;} }
