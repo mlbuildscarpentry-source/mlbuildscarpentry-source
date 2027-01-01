@@ -205,6 +205,34 @@ export default function Home() {
 
       </section>
 
+      {/* OUR TEAM */}
+      <section className="section team-section" id="team" aria-labelledby="team-heading">
+        <div className="team-content">
+          <div className="section-heading">
+            <h2 id="team-heading">Our Team</h2>
+            <p>Meet the people behind MLBuilds. Quality carpentry, a hands-on approach and a commitment to doing things right.</p>
+          </div>
+          <div className="team-grid">
+            <article className="team-member">
+              <img className="team-photo" src="/images/team-marcel.svg" alt="Marcel Lacasse" width="96" height="96" />
+              <div>
+                <h3>Marcel Lacasse, RSE</h3>
+                <p className="team-role">Owner &amp; Red Seal Carpenter</p>
+                <p>Marcel leads MLBuilds with a focus on craftsmanship, building science and lasting results. He works directly with clients from planning through the finishing details.</p>
+              </div>
+            </article>
+            <article className="team-member">
+              <div className="team-initial" aria-hidden="true">JJ</div>
+              <div>
+                <h3>Jacob Johnson</h3>
+                <p className="team-role">Carpenter Apprentice</p>
+                <p>Jacob is developing his skills through practical carpentry work and formal apprenticeship training, contributing to the quality and care that go into our projects.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
       {/* CONTACT */}
 
       <section className="section contact-section" id="contact">
