@@ -1,6 +1,7 @@
 import "./globals.css";
 import "./approved-palette.css";
 import Navbar from "./components/Navbar";
+import MetaConsent from "./components/MetaConsent";
 
 export const metadata = {
   ...(process.env.VERCEL_ENV === "preview" ? { robots: { index: false, follow: false } } : {}),
@@ -141,6 +142,7 @@ export default function RootLayout({ children }) {
         <Navbar />
 
         {children}
+        <MetaConsent />
       </body>
     </html>
   );

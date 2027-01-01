@@ -1,3 +1,4 @@
+import QuoteLink from "./QuoteLink";
 import Image from "next/image";
 import Footer from "./Footer";
 import { services } from "../service-content";
@@ -60,7 +61,7 @@ export default function ServicePage({ service, projects }) {
               <h1>{service.title}</h1>
               <p className="ml-service-lede">{service.lede}</p>
               <div className="ml-service-actions">
-                <a className="ml-quote" href="/#contact">Request a free quote <SiteArrow /></a>
+                <QuoteLink className="ml-quote">Request a free quote <SiteArrow /></QuoteLink>
                 <a className="ml-inline" href={projects ? "#deck-projects" : service.galleryHeading ? "#service-gallery" : service.image ? "#work" : "#scope"}>{service.image ? "See the work" : "Explore the services"} <SiteArrow down /></a>
               </div>
               <p className="ml-service-region">Ottawa · Orléans · Clarence-Rockland</p>
@@ -133,7 +134,7 @@ export default function ServicePage({ service, projects }) {
           )}
           <div className="ml-service-cta">
             <div><h2>Tell us what you’re planning.</h2><p>{service.brief}</p></div>
-            <a className="ml-quote" href="/#contact">Request a free quote <SiteArrow /></a>
+            <QuoteLink className="ml-quote">Request a free quote <SiteArrow /></QuoteLink>
           </div>
           <nav className="ml-related" aria-labelledby="ml-related-title">
             <h2 id="ml-related-title">Explore more of our work</h2>
