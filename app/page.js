@@ -217,12 +217,14 @@ export default function Home() {
               <img className="team-photo" src="/images/team-marcel.svg" alt="Marcel Lacasse" width="96" height="96" />
               <div>
                 <h3>Marcel Lacasse, RSE</h3>
-                <p className="team-role">Owner &amp; Red Seal Carpenter</p>
-                <p>Marcel leads MLBuilds with a focus on craftsmanship, building science and lasting results. He works directly with clients from planning through the finishing details.</p>
+                <p className="team-role">Founder &amp; Red Seal Carpenter</p>
+                <p>I started MLBuilds to build a company that takes pride in quality craftsmanship and doing things right. My background in custom home construction and residential renovations, including my experience with CADA Construction and The Conscious Builder, helped shape my approach to carpentry.</p>
+                <p>With additional training in advanced building science and Net Zero Ready renovations, I'm passionate about creating homes that are comfortable, energy-efficient and built to last. I believe good communication, attention to detail and continuous improvement are just as important as the work itself.</p>
+                <p>Outside of MLBuilds, I enjoy working out and staying active.</p>
               </div>
             </article>
             <article className="team-member">
-              <div className="team-initial" aria-hidden="true">JJ</div>
+              <img className="team-photo" src="/images/team-jacob.svg" alt="Jacob Johnson" width="96" height="96" />
               <div>
                 <h3>Jacob Johnson</h3>
                 <p className="team-role">Carpenter Apprentice</p>
