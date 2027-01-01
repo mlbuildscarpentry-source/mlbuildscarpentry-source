@@ -1,3 +1,5 @@
+import { MeasurementPreferences } from "./MetaConsent";
+
 export default function Footer() {
   return (
     <footer className="footer">
@@ -77,6 +79,13 @@ export default function Footer() {
 
       <div className="footer-bottom">
         © {new Date().getFullYear()} MLBUILDS Carpentry • Built with skill. Made to last.
+        <div className="ml-privacy-footer">
+          <details>
+            <summary>Privacy notice</summary>
+            <p>MLBuilds uses the information you submit through the quote form to respond to your project inquiry. Formspree processes and delivers those requests for us. If you consent to optional ad measurement and arrive from our paid ad, the quote may include its campaign label so we can learn which ads generate inquiries. Optional Meta ad measurement uses page visits and a successful quote-request event, browser and network details (including IP address, page URL and referrer), and cookie identifiers. Meta receives this information for advertising measurement and may use it for ad personalization; data may be processed outside Canada. We do not send quote form contact details to Meta. See <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta’s privacy policy</a> for its practices. Declining ad measurement does not affect your ability to contact us. You can change or withdraw consent with the preferences control; withdrawal stops future tracking from our site but does not undo information already shared. For privacy questions or requests, contact <a href="mailto:mlbuildscarpentry@gmail.com">mlbuildscarpentry@gmail.com</a>.</p>
+          </details>
+          <MeasurementPreferences />
+        </div>
       </div>
 
     </footer>
